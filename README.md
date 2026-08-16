@@ -1,5 +1,3 @@
----
-
 ## Project 1: Personal Reading Tracker (Warm-up)
 **Goal:** Rebuild your "write a lot of code" stamina.
 
